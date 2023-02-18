@@ -9,7 +9,7 @@
 | [YDKB UF2-BL](https://ydkb.io/help/#/keyboards/hw75) | 虚拟磁盘 | `.uf2` | `0x4000` | ✓ | Xikii × YDKB 所使用的 BL |
 | 杰哥升级助手 | 升级助手 | `.bin` | `0x7000` | × | 三叶虫 (wow) 一期出厂预装，需要更换 |
 | 稚晖君 HID-BL | HID | / | / | × | Xikii 出厂预装，需要更换 |
-| 花间小酌 | 虚拟磁盘 | `.bin` | `0x70000` | × | |
+| 花间小酌 | 虚拟磁盘 | `.bin` | `0x7000` | × | |
 
 ## Dynamic
 
